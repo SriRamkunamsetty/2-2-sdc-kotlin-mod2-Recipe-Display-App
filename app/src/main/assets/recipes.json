@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Veg Biryani",
+    "image": "https://www.madhuseverydayindian.com/wp-content/uploads/2022/11/easy-vegetable-biryani.jpg",
+    "ingredients": ["Rice", "Carrot", "Beans", "Spices"],
+    "steps": ["Wash rice", "Cook vegetables", "Mix spices", "Steam 10 mins"]
+  },
+  {
+    "name": "Pasta",
+    "image": "https://i.imgur.com/0umadnY.jpg",
+    "ingredients": ["Pasta", "Tomato Sauce", "Cheese"],
+    "steps": ["Boil pasta", "Prepare sauce", "Mix and serve"]
+  }
+]
